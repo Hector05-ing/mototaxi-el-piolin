@@ -1,11 +1,12 @@
-
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#14532d">
-<title>MotoTaxi EL Piolin</title>
+
+<title>Mototaxi El Piolín | Servicio de transporte</title>
 
 <style>
 * {
@@ -19,35 +20,38 @@ body {
     color: #1f2937;
 }
 
+/* ENCABEZADO */
 header {
     background: linear-gradient(135deg, #14532d, #16a34a);
     color: white;
     text-align: center;
-    padding: 35px 15px;
+    padding: 35px 15px 45px;
     border-radius: 0 0 30px 30px;
 }
 
-.logo {
-    width: 125px;
-    height: 125px;
+.logo-principal {
+    width: 190px;
+    height: 190px;
     object-fit: contain;
-    border-radius: 50%;
     background: white;
+    border-radius: 25px;
     padding: 8px;
-    margin-bottom: 12px;
+    box-shadow: 0 5px 20px #00000030;
 }
 
 header h1 {
-    margin: 5px;
+    margin: 18px 0 8px;
     font-size: 30px;
 }
 
 header p {
-    margin: 8px 0;
+    margin: 0;
+    font-size: 17px;
 }
 
+/* CONTENIDO */
 main {
-    max-width: 480px;
+    max-width: 650px;
     margin: 25px auto;
     padding: 15px;
 }
@@ -59,25 +63,62 @@ main {
 
 .intro h2 {
     color: #14532d;
+    font-size: 26px;
 }
 
-.contacto {
+.intro p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* IMAGEN SECUNDARIA */
+.personaje {
     background: white;
-    padding: 18px;
-    margin-bottom: 15px;
-    border-radius: 15px;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 25px;
+    text-align: center;
     box-shadow: 0 3px 12px #00000012;
 }
 
-.contacto h3 {
-    margin: 0 0 8px;
+.personaje img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.personaje h3 {
     color: #14532d;
+    margin-bottom: 5px;
+}
+
+.personaje p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* CONTACTOS */
+.contacto {
+    background: white;
+    padding: 20px;
+    margin-bottom: 17px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #00000012;
+    border-left: 5px solid #16a34a;
+}
+
+.contacto h3 {
+    margin: 0 0 12px;
+    color: #14532d;
+    font-size: 19px;
 }
 
 .numero {
     font-size: 23px;
     font-weight: bold;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
+    color: #1f2937;
 }
 
 .botones {
@@ -89,10 +130,16 @@ main {
     flex: 1;
     text-align: center;
     text-decoration: none;
-    padding: 12px 5px;
-    border-radius: 9px;
+    padding: 13px 8px;
+    border-radius: 10px;
     color: white;
     font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
 }
 
 .llamar {
@@ -103,11 +150,34 @@ main {
     background: #128c4a;
 }
 
+/* PIE DE PÁGINA */
 footer {
+    background: #14532d;
+    color: white;
     text-align: center;
-    padding: 25px;
-    color: #64748b;
-    font-size: 14px;
+    padding: 25px 15px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin-bottom: 0;
+    color: #dcfce7;
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .logo-principal {
+        width: 160px;
+        height: 160px;
+    }
+
+    .numero {
+        font-size: 21px;
+    }
 }
 </style>
 </head>
@@ -115,61 +185,126 @@ footer {
 <body>
 
 <header>
-    <img src="logo.png" alt="Logo MotoTaxi EL Piolin"
-         class="logo"
-         onerror="this.style.display='none'">
 
-    <h1>MOTOTAXI EL PIOLIN</h1>
+    <img src="piolin1.jpeg"
+         alt="Personaje de Mototaxi El Piolín"
+         class="logo-principal">
+
+    <h1>MOTOTAXI EL PIOLÍN</h1>
+
     <p>¡Estamos para servirte!</p>
+
 </header>
 
 <main>
-    <div class="intro">
+
+    <section class="intro">
+
+        <h2>¡Bienvenido!</h2>
+
+        <p>
+            ¿Necesitas transporte?
+            Comunícate con nosotros y con gusto te atenderemos.
+        </p>
+
+    </section>
+
+    <section class="personaje">
+
+        <img src="piolin2.jpeg"
+             alt="Piolín, personaje de Mototaxi El Piolín">
+
+        <h3>¡Estamos listos para llevarte!</h3>
+
+        <p>Tu transporte de confianza.</p>
+
+    </section>
+
+    <section class="intro">
+
         <h2>Contáctanos</h2>
-        <p>Selecciona cualquiera de nuestros números para comunicarte.</p>
-    </div>
+
+        <p>
+            Selecciona cualquiera de nuestros números
+            para comunicarte.
+        </p>
+
+    </section>
 
     <div class="contacto">
+
         <h3>Contacto 1</h3>
+
         <div class="numero">443 922 95 36</div>
+
         <div class="botones">
-            <a class="btn llamar" href="tel:+524439229536">Llamar</a>
-            <a class="btn whatsapp" href="https://wa.me/524439229536">WhatsApp</a>
+            <a class="btn llamar"
+               href="tel:+524439229536">📞 Llamar</a>
+
+            <a class="btn whatsapp"
+               href="https://wa.me/524439229536">WhatsApp</a>
         </div>
+
     </div>
 
     <div class="contacto">
+
         <h3>Contacto 2</h3>
+
         <div class="numero">351 351 73 35</div>
+
         <div class="botones">
-            <a class="btn llamar" href="tel:+523513517335">Llamar</a>
-            <a class="btn whatsapp" href="https://wa.me/523513517335">WhatsApp</a>
+            <a class="btn llamar"
+               href="tel:+523513517335">📞 Llamar</a>
+
+            <a class="btn whatsapp"
+               href="https://wa.me/523513517335">WhatsApp</a>
         </div>
+
     </div>
 
     <div class="contacto">
+
         <h3>Contacto 3</h3>
+
         <div class="numero">351 283 24 75</div>
+
         <div class="botones">
-            <a class="btn llamar" href="tel:+523512832475">Llamar</a>
-            <a class="btn whatsapp" href="https://wa.me/523512832475">WhatsApp</a>
+            <a class="btn llamar"
+               href="tel:+523512832475">📞 Llamar</a>
+
+            <a class="btn whatsapp"
+               href="https://wa.me/523512832475">WhatsApp</a>
         </div>
+
     </div>
 
     <div class="contacto">
+
         <h3>Contacto 4</h3>
+
         <div class="numero">351 181 89 56</div>
+
         <div class="botones">
-            <a class="btn llamar" href="tel:+523511818956">Llamar</a>
-            <a class="btn whatsapp" href="https://wa.me/523511818956">WhatsApp</a>
+            <a class="btn llamar"
+               href="tel:+523511818956">📞 Llamar</a>
+
+            <a class="btn whatsapp"
+               href="https://wa.me/523511818956">WhatsApp</a>
         </div>
+
     </div>
+
 </main>
 
 <footer>
-    <strong>MotoTaxi EL Piolin</strong>
+
+    <strong>MOTOTAXI EL PIOLÍN</strong>
+
     <p>¡Gracias por tu preferencia!</p>
+
 </footer>
 
 </body>
 </html>
+```
